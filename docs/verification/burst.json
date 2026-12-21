@@ -1,0 +1,18 @@
+{
+  "session": 4,
+  "tierId": 41,
+  "requests": 40,
+  "initialStock": 12,
+  "accepted": 12,
+  "soldOut": 28,
+  "duplicateReplays": 4,
+  "limitedStatus": 429,
+  "retryAfterSeconds": 10,
+  "elapsedMs": 246.75,
+  "requestsPerSecond": 162.11,
+  "httpP99Ms": 244.23,
+  "observedConfirmationP99Ms": 14653.33,
+  "databaseStock": 0,
+  "redisStock": 0,
+  "newConfirmedRows": 12
+}

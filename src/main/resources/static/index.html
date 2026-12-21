@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f2e7">
+  <meta name="description" content="潮汐剧场演出排期与限量抢票。">
+  <title>潮汐剧场 · 演出与票务</title>
+  <link rel="icon" href="/art/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css">
+  <script type="module" src="/site.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-tide" viewBox="0 0 32 32"><path d="M3 11c6 0 6-4 13-4s7 4 13 4M3 17c6 0 6-4 13-4s7 4 13 4M3 23c6 0 6-4 13-4s7 4 13 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.45"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="5.9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15 8v2m0 1v2m0 1v2" fill="none" stroke="currentColor" stroke-width="1.35"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M18 10c0 4-6 9-6 9s-6-5-6-9a6 6 0 1 1 12 0Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="潮汐剧场首页">
+      <span class="brand-icon"><svg aria-hidden="true"><use href="#i-tide"></use></svg></span>
+      <span class="brand-text">潮汐剧场<small>TIDE THEATRE</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#/" data-nav="shows">演出排期</a>
+      <a href="#/orders" data-nav="orders">我的订单</a>
+      <a href="#/organizer" data-nav="organizer">主办方</a>
+    </nav>
+    <button class="account" type="button" id="account">登录</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner"><a class="footer-brand" href="#/">潮汐剧场 <span>TIDE THEATRE</span></a><span>校园与小型演出票务</span><a href="#/organizer">主办方入口</a></div>
+</footer>
+<dialog id="login" aria-labelledby="login-heading">
+  <form id="login-form">
+    <button type="button" id="close-login" class="close" aria-label="关闭">×</button>
+    <p class="eyebrow"><span></span> BOX OFFICE</p>
+    <h2 id="login-heading">登录潮汐剧场</h2>
+    <p class="muted">使用演示昵称登录，之后用同一个昵称查看预约。</p>
+    <label>演示昵称<input name="username" autocomplete="username" placeholder="例如 tide_guest" pattern="[A-Za-z0-9_\-]{2,48}" title="2–48 个字母、数字、下划线或连字符" required></label>
+    <details><summary>主办方登录</summary><label>主办方口令<input name="organizerCode" type="password" autocomplete="off"></label></details>
+    <p id="login-error" class="notice" role="alert" hidden></p>
+    <button type="submit" class="button primary">登录 <svg aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+  </form>
+</dialog>
+</body>
+</html>

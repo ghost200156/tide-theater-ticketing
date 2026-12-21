@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 300" width="970" height="300" role="img" aria-labelledby="title">
+<title id="title">关系模型 · MySQL schema</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l8 4-8 4z" fill="#60766a"/></marker></defs>
+<style>
+text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#173934}.small{font-size:13px;fill:#53675e}.head{font-size:17px;font-weight:700}.main{font-size:23px;font-weight:700}.hint{font-size:11px;letter-spacing:2px;fill:#a54333}.wire{stroke:#60766a;stroke-width:1.5;fill:none;marker-end:url(#a)}
+</style>
+<path fill="#f6f2e7" d="M0 0h970v300H0z"/>
+<path d="M25 69h920" stroke="#cbc8b6"/>
+<text x="25" y="24" class="hint">TIDE THEATRE / TECHNICAL NOTES</text><text x="25" y="54" class="main">关系模型 · MySQL schema</text>
+<rect x="25" y="110" width="190" height="117" fill="#fffaf0" stroke="#a7b0a0"/><text x="37" y="134" class="head">show_session</text><text x="37" y="155" class="small">PK  id</text><text x="37" y="173" class="small">title · venue · category</text><text x="37" y="191" class="small">starts_at · sale window</text>
+<rect x="268" y="110" width="188" height="117" fill="#fffaf0" stroke="#a7b0a0"/><text x="280" y="134" class="head">ticket_tier</text><text x="280" y="155" class="small">PK  id  ·  FK  session_id</text><text x="280" y="173" class="small">name · price · capacity</text><text x="280" y="191" class="small">stock (0..capacity)</text>
+<rect x="509" y="110" width="211" height="139" fill="#fffaf0" stroke="#a7b0a0"/><text x="521" y="134" class="head">ticket_order</text><text x="521" y="155" class="small">PK  id · FK  session_id</text><text x="521" y="173" class="small">FK  tier_id · buyer · status</text><text x="521" y="191" class="small">UNIQUE  session + 成功买家</text><text x="521" y="209" class="small">created_at</text>
+<rect x="774" y="110" width="171" height="117" fill="#fffaf0" stroke="#a7b0a0"/><text x="786" y="134" class="head">cache_outbox</text><text x="786" y="155" class="small">PK  id</text><text x="786" y="173" class="small">session_id</text><text x="786" y="191" class="small">created_at / next_attempt</text>
+<path class="wire" d="M215 174h52"/>
+<path class="wire" d="M456 174h52"/>
+<path class="wire" d="M720 174h53"/>
+<path class="wire" d="M118 109V90h474v19"/>
+<text class="small" x="221" y="164">1:N</text>
+<text class="small" x="465" y="164">1:N</text>
+<text class="small" x="727" y="164">TX</text></svg>

@@ -1,0 +1,26 @@
+name: Verify
+on: [push, pull_request]
+jobs:
+  real-stack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - run: docker compose up -d --wait
+      - run: ./mvnw --batch-mode verify
+        env:
+          TIDE_INTEGRATION: 'true'
+      - if: failure()
+        run: docker compose logs --tail=60
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: target/surefire-reports/
+      - if: always()
+        run: docker compose down -v

@@ -1,0 +1,46 @@
+server:
+  port: ${PORT:8080}
+spring:
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3307/tide?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true}
+    username: ${MYSQL_USER:tide}
+    password: ${MYSQL_PASSWORD:tide_local}
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6380}
+      timeout: 2s
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:localhost:9092}
+    consumer:
+      group-id: tide-theater-v1
+      auto-offset-reset: earliest
+    producer:
+      acks: all
+      properties:
+        delivery.timeout.ms: 10000
+        request.timeout.ms: 3000
+        max.block.ms: 3000
+  task:
+    scheduling:
+      pool:
+        size: 3
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+logging:
+  pattern:
+    level: "%5p [trace:%X{traceId:-}]"
+tide:
+  organizer-code: ${ORGANIZER_CODE:tide-host}
+mybatis-plus:
+  configuration:
+    arg-name-based-constructor-auto-mapping: true
+  global-config:
+    banner: false

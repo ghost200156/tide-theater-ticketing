@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 430" width="970" height="430" role="img" aria-labelledby="title">
+<title id="title">抢票时序 · Reservation flow</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l8 4-8 4z" fill="#60766a"/></marker></defs>
+<style>
+text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#173934}.small{font-size:13px;fill:#53675e}.head{font-size:17px;font-weight:700}.main{font-size:23px;font-weight:700}.hint{font-size:11px;letter-spacing:2px;fill:#a54333}.wire{stroke:#60766a;stroke-width:1.5;fill:none;marker-end:url(#a)}
+</style>
+<path fill="#f6f2e7" d="M0 0h970v430H0z"/>
+<path d="M25 69h920" stroke="#cbc8b6"/>
+<text x="25" y="24" class="hint">TIDE THEATRE / TECHNICAL NOTES</text><text x="25" y="54" class="main">抢票时序 · Reservation flow</text>
+<rect x="28" y="90" width="130" height="32" fill="#e7ece0" stroke="#a7b0a0"/>
+<text x="93" y="112" text-anchor="middle" class="head">Browser</text>
+<path d="M93 123v281" stroke="#adb5a6" stroke-dasharray="4 4"/>
+<rect x="225" y="90" width="130" height="32" fill="#e7ece0" stroke="#a7b0a0"/>
+<text x="290" y="112" text-anchor="middle" class="head">API / Lua</text>
+<path d="M290 123v281" stroke="#adb5a6" stroke-dasharray="4 4"/>
+<rect x="420" y="90" width="130" height="32" fill="#e7ece0" stroke="#a7b0a0"/>
+<text x="485" y="112" text-anchor="middle" class="head">Redis</text>
+<path d="M485 123v281" stroke="#adb5a6" stroke-dasharray="4 4"/>
+<rect x="615" y="90" width="130" height="32" fill="#e7ece0" stroke="#a7b0a0"/>
+<text x="680" y="112" text-anchor="middle" class="head">Kafka worker</text>
+<path d="M680 123v281" stroke="#adb5a6" stroke-dasharray="4 4"/>
+<rect x="810" y="90" width="130" height="32" fill="#e7ece0" stroke="#a7b0a0"/>
+<text x="875" y="112" text-anchor="middle" class="head">MySQL</text>
+<path d="M875 123v281" stroke="#adb5a6" stroke-dasharray="4 4"/>
+<path class="wire" d="M93 156H290"/><text class="small" x="121.5" y="148">POST /grab</text>
+<path class="wire" d="M290 186H485"/><text class="small" x="317.5" y="178">滑窗限流 + 原子预扣</text>
+<path class="wire" d="M485 216H290"/><text class="small" x="317.5" y="208">订单号 / 拒绝</text>
+<path class="wire" d="M290 246H93"/><text class="small" x="121.5" y="238">202 Accepted</text>
+<path class="wire" d="M485 276H680"/><text class="small" x="512.5" y="268">待投递 → Kafka ACK</text>
+<path class="wire" d="M680 306H875"/><text class="small" x="707.5" y="298">事务扣减 + 订单 + Outbox</text>
+<path class="wire" d="M875 336H680"/><text class="small" x="707.5" y="328">COMMIT → 删除缓存</text>
+<path class="wire" d="M93 366H290"/><text class="small" x="121.5" y="358">GET /orders/{id}</text>
+<path class="wire" d="M290 396H93"/><text class="small" x="121.5" y="388">PENDING / CONFIRMED / FAILED</text></svg>

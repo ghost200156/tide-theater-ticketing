@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 355" width="970" height="355" role="img" aria-labelledby="title">
+<title id="title">应用架构 · Architecture</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l8 4-8 4z" fill="#60766a"/></marker></defs>
+<style>
+text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#173934}.small{font-size:13px;fill:#53675e}.head{font-size:17px;font-weight:700}.main{font-size:23px;font-weight:700}.hint{font-size:11px;letter-spacing:2px;fill:#a54333}.wire{stroke:#60766a;stroke-width:1.5;fill:none;marker-end:url(#a)}
+</style>
+<path fill="#f6f2e7" d="M0 0h970v355H0z"/>
+<path d="M25 69h920" stroke="#cbc8b6"/>
+<text x="25" y="24" class="hint">TIDE THEATRE / TECHNICAL NOTES</text><text x="25" y="54" class="main">应用架构 · Architecture</text>
+<rect x="25" y="114" width="174" height="72" fill="#fffaf0" stroke="#a7b0a0"/><text x="37" y="138" class="head">Browser</text><text x="37" y="159" class="small">演出排期 / 预约 / 订单</text>
+<rect x="255" y="106" width="210" height="94" fill="#e7ece0" stroke="#a7b0a0"/><text x="267" y="130" class="head">Spring Boot</text><text x="267" y="151" class="small">HTTP · 认证 · AOP 限流</text><text x="267" y="169" class="small">Caffeine L1 · MyBatis-Plus</text>
+<rect x="532" y="92" width="177" height="86" fill="#fffaf0" stroke="#a7b0a0"/><text x="544" y="116" class="head">Redis 7</text><text x="544" y="137" class="small">L2 · 令牌 · Lua 限流</text><text x="544" y="155" class="small">预扣 · 一人一单 · 待投递</text>
+<rect x="532" y="225" width="177" height="88" fill="#fffaf0" stroke="#a7b0a0"/><text x="544" y="249" class="head">Kafka · KRaft</text><text x="544" y="270" class="small">异步落单 · 重试 / DLT</text><text x="544" y="288" class="small">缓存删除补偿</text>
+<rect x="775" y="225" width="175" height="88" fill="#fffaf0" stroke="#a7b0a0"/><text x="787" y="249" class="head">MySQL 8</text><text x="787" y="270" class="small">场次 · 票档 · 订单</text><text x="787" y="288" class="small">条件扣减 · Outbox</text>
+<path class="wire" d="M199 150h55"/>
+<path class="wire" d="M465 136h66"/>
+<path class="wire" d="M620 179v45"/>
+<path class="wire" d="M709 269h65"/>
+<path class="wire" d="M360 201v66h171"/>
+<path class="wire" d="M414 200v130h448v-16"/>
+<text class="small" x="209" y="142">HTTP</text>
+<text class="small" x="470" y="127">L2 / Lua</text>
+<text class="small" x="630" y="208">ACK</text>
+<text class="small" x="428" y="323">DB read / write</text></svg>

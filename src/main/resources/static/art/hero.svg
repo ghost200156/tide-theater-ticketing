@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 442">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<path fill="#102f30" d="M0 0h800v442H0z"/>
+<g fill="none" stroke="#d3B77d"><path d="M0 0v442" opacity=".12"/>
+<path d="M68 0v442" opacity=".12"/>
+<path d="M136 0v442" opacity=".12"/>
+<path d="M204 0v442" opacity=".12"/>
+<path d="M272 0v442" opacity=".12"/>
+<path d="M340 0v442" opacity=".12"/>
+<path d="M408 0v442" opacity=".12"/>
+<path d="M476 0v442" opacity=".12"/>
+<path d="M544 0v442" opacity=".12"/>
+<path d="M612 0v442" opacity=".12"/>
+<path d="M680 0v442" opacity=".12"/>
+<path d="M748 0v442" opacity=".12"/>
+<path d="M816 0v442" opacity=".12"/><path d="M0 72h800M0 154h800M0 235h800M0 318h800M0 400h800" opacity=".15"/></g>
+<circle cx="488" cy="160" r="119" fill="#daaf70"/>
+<circle cx="513" cy="141" r="111" fill="#173939"/>
+<g fill="none" stroke="#e4c691" opacity=".48"><circle cx="488" cy="160" r="126"/><circle cx="488" cy="160" r="135"/><path d="M488 10v300M337 160h302" stroke-dasharray="2 7"/></g>
+<path fill="#214542" d="M0 190Q122 157 247 223T495 210Q656 173 800 170V442H0Z"/>
+<path fill="#153635" d="M0 246Q115 155 253 243T498 239Q654 162 800 201V442H0Z"/>
+<g stroke="#92ad89" stroke-width="1.25" fill="none"><path d="M-38 218C 114 106 224 242 391 185S 591 122 838 178" opacity=".66"/>
+<path d="M-38 228C 116 116.5 225 252 391 195S 590 132 838 188" opacity=".36"/>
+<path d="M-38 238C 118 127 226 262 391 205S 589 142 838 198" opacity=".36"/>
+<path d="M-38 248C 120 137.5 227 272 391 215S 588 152 838 208" opacity=".36"/>
+<path d="M-38 258C 122 148 228 282 391 225S 587 162 838 218" opacity=".66"/>
+<path d="M-38 268C 124 158.5 229 292 391 235S 586 172 838 228" opacity=".36"/>
+<path d="M-38 278C 126 169 230 302 391 245S 585 182 838 238" opacity=".36"/>
+<path d="M-38 288C 128 179.5 231 312 391 255S 584 192 838 248" opacity=".36"/>
+<path d="M-38 298C 130 190 232 322 391 265S 583 202 838 258" opacity=".66"/>
+<path d="M-38 308C 132 200.5 233 332 391 275S 582 212 838 268" opacity=".36"/>
+<path d="M-38 318C 134 211 234 342 391 285S 581 222 838 278" opacity=".36"/>
+<path d="M-38 328C 136 221.5 235 352 391 295S 580 232 838 288" opacity=".36"/>
+<path d="M-38 338C 138 232 236 362 391 305S 579 242 838 298" opacity=".66"/>
+<path d="M-38 348C 140 242.5 237 372 391 315S 578 252 838 308" opacity=".36"/>
+<path d="M-38 358C 142 253 238 382 391 325S 577 262 838 318" opacity=".36"/>
+<path d="M-38 368C 144 263.5 239 392 391 335S 576 272 838 328" opacity=".36"/>
+<path d="M-38 378C 146 274 240 402 391 345S 575 282 838 338" opacity=".66"/>
+<path d="M-38 388C 148 284.5 241 412 391 355S 574 292 838 348" opacity=".36"/>
+<path d="M-38 398C 150 295 242 422 391 365S 573 302 838 358" opacity=".36"/>
+<path d="M-38 408C 152 305.5 243 432 391 375S 572 312 838 368" opacity=".36"/>
+<path d="M-38 418C 154 316 244 442 391 385S 571 322 838 378" opacity=".66"/>
+<path d="M-38 428C 156 326.5 245 452 391 395S 570 332 838 388" opacity=".36"/>
+<path d="M-38 438C 158 337 246 462 391 405S 569 342 838 398" opacity=".36"/>
+<path d="M-38 448C 160 347.5 247 472 391 415S 568 352 838 408" opacity=".36"/>
+<path d="M-38 458C 162 358 248 482 391 425S 567 362 838 418" opacity=".66"/>
+<path d="M-38 468C 164 368.5 249 492 391 435S 566 372 838 428" opacity=".36"/>
+<path d="M-38 478C 166 379 250 502 391 445S 565 382 838 438" opacity=".36"/>
+<path d="M-38 488C 168 389.5 251 512 391 455S 564 392 838 448" opacity=".36"/>
+<path d="M-38 498C 170 400 252 522 391 465S 563 402 838 458" opacity=".66"/></g>
+<path d="M0 389C160 270 251 423 417 360S648 267 800 322v120H0Z" opacity=".36" fill="#092626"/>
+<g fill="none" stroke="#d3b77d" opacity=".65"><path d="M58 67h106m-106 0v61m113 245h104m-104 0v18M694 105h44v129M498 328h79v29"/><circle cx="171" cy="373" r="3"/><circle cx="694" cy="105" r="3"/><circle cx="498" cy="328" r="3"/></g>
+<g fill="#d5b678"><circle cx="239" cy="86" r="2"/><circle cx="293" cy="120" r="2"/><circle cx="652" cy="125" r="2"/><circle cx="785" cy="273" r="2"/><path d="M294 70h14m-7-7v14m333 82h14m-7-7v14" stroke="#d5b678"/></g>
+<path d="M0 0h800v442H0z" filter="url(#grain)" opacity=".15"/>
+</svg>
